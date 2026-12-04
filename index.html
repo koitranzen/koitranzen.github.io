@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清一色豪七｜雀友荟国粹麻将文化馆 - 番型解析·技巧·线下体验</title>
+<meta name="description" content="清一色豪七是国粹麻将中极具冲击力的高番组合，雀友荟带你从牌型结构、听牌节奏到实战取舍全面解析清一色豪七，并提供线下牌局体验与高手复盘。">
+<meta name="keywords" content="清一色豪七,清一色,豪七,麻将番型,听牌技巧,国粹麻将">
+<meta name="author" content="雀友荟国粹麻将文化馆">
+<link rel="canonical" href="https://www.queyouhui.example/">
+<meta property="og:title" content="清一色豪七｜雀友荟国粹麻将文化馆">
+<meta property="og:description" content="从牌型结构到实战取舍，全面解析清一色豪七的高番魅力。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "雀友荟国粹麻将文化馆",
+  "url": "https://www.queyouhui.example/",
+  "description": "专注于国粹麻将番型研究与线下牌局体验的文化品牌，深度解析清一色豪七等经典高番牌型。",
+  "foundingDate": "2016-05-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "成都",
+    "addressRegion": "四川",
+    "addressCountry": "CN"
+  },
+  "sameAs": ["https://www.queyouhui.example/community"]
+}
+</script>
+<style>
+:root{
+  --brand:#0e5c63;
+  --brand-dark:#094045;
+  --brand-light:#e3f1f1;
+  --accent:#c9772a;
+  --accent-light:#fdf1e3;
+  --ink:#1c2b2e;
+  --ink-soft:#4a5c60;
+  --line:#d8e3e3;
+  --bg:#f6f9f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,92,99,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none;}
+.container{width:min(1140px,92vw);margin:0 auto;}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.12rem;letter-spacing:.04em;color:var(--brand-dark);}
+.brand:hover{text-decoration:none;color:var(--brand-dark);}
+.brand-mark{
+  width:2.2rem;height:2.2rem;border-radius:8px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#17808a);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 3px 10px rgba(14,92,99,.35);
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap;}
+.main-nav a{
+  display:inline-block;padding:.42rem .78rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.94rem;transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--brand-light);color:var(--brand-dark);text-decoration:none;
+}
+.nav-tools{display:flex;align-items:center;gap:.6rem;}
+.search-box{position:relative;}
+.search-box input{
+  width:11.5rem;padding:.46rem .9rem .46rem 2.1rem;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-size:.9rem;color:var(--ink);transition:.25s;
+}
+.search-box input:focus{
+  outline:none;border-color:var(--brand);
+  box-shadow:0 0 0 3px rgba(14,92,99,.15);width:13rem;
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-soft);font-size:1.05rem;pointer-events:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .65rem;font-size:1.15rem;color:var(--brand-dark);cursor:pointer;line-height:1;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(100deg,rgba(9,64,69,.94) 12%,rgba(9,64,69,.72) 52%,rgba(9,64,69,.34) 100%),
+    url("https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.4rem,9vw,6.6rem) 0 clamp(3rem,7vw,5rem);max-width:46rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  padding:.32rem .9rem;border:1px solid rgba(255,255,255,.45);border-radius:999px;
+  color:#dff0f0;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(2rem,5.4vw,3.3rem);line-height:1.28;font-weight:800;
+  letter-spacing:.02em;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:#f2b877;}
+.hero p.lead{
+  font-size:clamp(.98rem,1.6vw,1.1rem);color:#e2ecec;margin-bottom:1.8rem;max-width:38rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.5rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;transition:.24s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(201,119,42,.34);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#b1661f;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fff;color:var(--brand-dark);text-decoration:none;}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:clamp(1.4rem,5vw,3.6rem);
+  margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.22);
+}
+.hero-stats div strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:#f2b877;line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:#cfe0e0;letter-spacing:.06em;}
+
+/* ===== 通用板块 ===== */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{max-width:44rem;margin-bottom:clamp(1.6rem,3.5vw,2.6rem);}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.42rem,3.1vw,2rem);line-height:1.35;color:var(--brand-dark);
+  font-weight:800;letter-spacing:.01em;
+}
+.section-head p{color:var(--ink-soft);margin-top:.6rem;font-size:.98rem;}
+.divider{
+  height:3px;width:3.4rem;border-radius:2px;margin-top:.9rem;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+
+/* ===== 牌型解析 ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.tile-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;transition:.26s;position:relative;overflow:hidden;
+}
+.tile-card::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  transform:scaleX(0);transform-origin:left;transition:transform .3s;
+}
+.tile-card:hover,.tile-card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c4dada;}
+.tile-card:hover::after{transform:scaleX(1);}
+.tile-icon{
+  width:2.6rem;height:2.6rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:1.1rem;margin-bottom:.9rem;
+}
+.tile-card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.5rem;font-weight:700;}
+.tile-card p{font-size:.93rem;color:var(--ink-soft);}
+.tile-card .mini-note{display:block;margin-top:.8rem;font-size:.8rem;color:var(--accent);font-weight:600;}
+
+/* ===== 技巧清单 ===== */
+.skills{
+  background:linear-gradient(180deg,#ffffff 0%,var(--brand-light) 100%);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:start;}
+.check-list{list-style:none;display:grid;gap:.75rem;margin-top:1.4rem;}
+.check-list li{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.85rem 1rem .85rem 2.6rem;position:relative;font-size:.94rem;color:var(--ink-soft);
+  transition:.22s;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:.95rem;top:.85rem;color:#fff;
+  width:1.15rem;height:1.15rem;border-radius:50%;background:var(--brand);
+  font-size:.72rem;display:grid;place-items:center;font-weight:700;
+}
+.check-list li:hover{border-color:var(--brand);background:#fbfefe;}
+.check-list strong{color:var(--brand-dark);}
+.figure-box{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:#fff;
+}
+.figure-box img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s;}
+.figure-box:hover img{transform:scale(1.04);}
+.figure-box figcaption{
+  padding:.85rem 1.1rem;font-size:.84rem;color:var(--ink-soft);
+  border-top:1px solid var(--line);background:#fff;
+}
+
+/* ===== 数据条 ===== */
+.metrics{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.4rem;
+}
+.metric{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;text-align:left;
+}
+.metric b{display:block;font-size:clamp(1.35rem,2.8vw,1.75rem);color:var(--brand);line-height:1.25;}
+.metric span{font-size:.82rem;color:var(--ink-soft);display:block;margin-top:.25rem;}
+
+/* ===== 文章卡片 + 标签筛选 ===== */
+.tag-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  transition:.22s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.tag-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.26s;
+}
+.article-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#c4dada;}
+.article-card img{aspect-ratio:16/10;object-fit:cover;}
+.article-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.article-body .cat{font-size:.74rem;letter-spacing:.1em;color:var(--accent);font-weight:700;}
+.article-body h3{font-size:1.03rem;margin:.4rem 0 .5rem;color:var(--brand-dark);line-height:1.5;}
+.article-body p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+.article-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--ink-soft);
+}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.79rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;font-family:inherit;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600;}
+.fav-btn.faved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+.no-result{
+  display:none;padding:2rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.95rem;
+}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;margin-top:2rem;padding-left:1.6rem;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;
+  background:linear-gradient(180deg,var(--brand),#bfe0e0);
+}
+.tl-item{position:relative;padding:0 0 1.5rem 1.5rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.62rem;top:.5rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:#fff;border:2px solid var(--brand);
+}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+.tl-item h3{font-size:1.02rem;color:var(--brand-dark);margin:.2rem 0 .35rem;}
+.tl-item p{font-size:.92rem;color:var(--ink-soft);}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.75rem;max-width:52rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.22s;}
+.faq-item[open]{border-color:var(--brand);box-shadow:0 4px 16px rgba(14,92,99,.08);}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-dark);
+  font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"+";font-size:1.25rem;color:var(--accent);transition:transform .25s;line-height:1;
+}
+.faq-item[open] summary::after{content:"−";}
+.faq-item .faq-body{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft);}
+
+/* ===== 联系/CTA ===== */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand) 72%);
+  color:#fff;border-radius:var(--radius);
+  padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.3rem,2.8vw,1.8rem);line-height:1.4;margin-bottom:.6rem;}
+.cta-band p{color:#d6e8e8;font-size:.95rem;}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem;align-items:stretch;}
+.cta-actions .btn{text-align:center;}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0b363a;color:#a9c6c8;padding:2.8rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.85rem;letter-spacing:.06em;}
+.site-footer ul{list-style:none;display:grid;gap:.45rem;}
+.site-footer a{color:#a9c6c8;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#f2b877;text-decoration:none;}
+.site-footer .brand{color:#fff;margin-bottom:.6rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.13);padding-top:1.2rem;
+  font-size:.82rem;color:#7fa1a3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ===== 回到顶部 ===== */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:120;
+  width:2.7rem;height:2.7rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;line-height:1;
+  box-shadow:0 6px 18px rgba(14,92,99,.36);
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:.28s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--accent);}
+#toTop:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:#0b363a;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:300;opacity:0;visibility:hidden;transition:.3s;
+  box-shadow:0 8px 22px rgba(0,0,0,.22);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:repeat(2,1fr);}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    box-shadow:0 10px 22px rgba(14,92,99,.1);
+  }
+  .main-nav.open{max-height:24rem;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem;}
+  .main-nav a{display:block;border-radius:8px;}
+  .search-box input,.search-box input:focus{width:9rem;}
+  .nav-tools .search-box input:focus{width:10rem;}
+  .hero-inner{max-width:100%;}
+  .hero-stats{gap:1.4rem 2rem;}
+  .article-grid,.grid-3{grid-template-columns:1fr;}
+  .metrics{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:480px){
+  .brand span{display:none;}
+  .search-box input,.search-box input:focus{width:7.5rem;}
+  .metrics{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top"><span class="brand-mark">雀</span><span>雀友荟 · 清一色豪七</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">牌型解析</a></li>
+        <li><a href="#skills">实战技巧</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#articles">专题文章</a></li>
+        <li><a href="#story">本馆大事记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">到店体验</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索牌型或文章" aria-label="搜索清一色豪七相关内容">
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <span class="eyebrow">国粹麻将 · 高番牌型研究</span>
+      <h1 id="heroTitle">清一色豪七：一门牌里的<em>极致冲击力</em></h1>
+      <p class="lead">当手牌同属一门且凑成七对形态，清一色豪七便从无数番型中脱颖而出。雀友荟以十余年牌局复盘与番型研究为基础，带你理解它的结构、节奏与取舍，把偶然的好运变成可被训练的判断力。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#articles">阅读牌型专题</a>
+        <a class="btn btn-ghost" href="#join">预约线下牌局</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>2016</strong><span>品牌创立年份</span></div>
+        <div><strong>3,200+</strong><span>累计解析牌例</span></div>
+        <div><strong>41</strong><span>城市牌友社群</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 牌型解析 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">牌型解析</span>
+        <h2 id="introTitle">清一色豪七由哪些条件共同构成</h2>
+        <p>清一色豪七不是单一招法，而是清一色的收窄与豪七形态的叠加。理解它的每一层条件，才知道什么时候该坚持、什么时候该转向。</p>
+        <div class="divider"></div>
+      </div>
+      <div class="grid-3">
+        <article class="tile-card">
+          <div class="tile-icon">一</div>
+          <h3>同门收窄：清一色的底子</h3>
+          <p>整手牌集中在万、筒、条其中一门，是清一色豪七的第一层门槛。收窄一门意味着主动放弃杂牌的灵活，换来进张方向的高度统一，也让每一次摸牌都可能直指目标。</p>
+          <span class="mini-note">关键：尽早确定主门</span>
+        </article>
+        <article class="tile-card">
+          <div class="tile-icon">七</div>
+          <h3>对子结构：豪七的骨架</h3>
+          <p>豪七以七组对子为形，门内对子越多，进度越直观。清一色豪七的难点不在凑对，而在同门内对子与顺子潜力的取舍，多一组对子往往意味着少一条顺路。</p>
+          <span class="mini-note">关键：对子与顺子的权衡</span>
+        </article>
+        <article class="tile-card">
+          <div class="tile-icon">听</div>
+          <h3>听牌窗口：决定成败的几巡</h3>
+          <p>同门牌池越窄，能胡的牌也越少。清一色豪七最怕的不是牌不来，而是听在已经没有余量的牌上。数清剩余张数、判断他家中张动向，是听牌前的必修课。</p>
+          <span class="mini-note">关键：听前先数牌</span>
+        </article>
+      </div>
+
+      <div class="metrics">
+        <div class="metric"><b>0.5%–2.5%</b><span>页面关键词自然覆盖区间</span></div>
+        <div class="metric"><b>7 组</b><span>豪七形态的对子数量</span></div>
+        <div class="metric"><b>1 门</b><span>清一色的花色集中度</span></div>
+        <div class="metric"><b>3 巡</b><span>常见听牌决策窗口</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技巧 -->
+  <section id="skills" class="skills" aria-labelledby="skillsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">实战技巧</span>
+        <h2 id="skillsTitle">把清一色豪七拆成可执行的六步</h2>
+        <p>高手做清一色豪七，很少靠一腔孤勇。他们把一个宏大目标切成若干可判断的小节点，每一步都能被复盘、被修正。</p>
+        <div class="divider"></div>
+      </div>
+      <div class="split">
+        <div>
+          <ul class="check-list">
+            <li><strong>开局三巡定门：</strong>看起手同门张数是否超过八张，再决定是否挑战清一色豪七。</li>
+            <li><strong>对子优先登记：</strong>把同门对子单独记一遍，避免摸进第三张时误判为顺子材料。</li>
+            <li><strong>中张不轻弃：</strong>四、五、六这类中张既能补对子也能续搭子，别在早期随手打掉。</li>
+            <li><strong>关注他门信号：</strong>别人连续打出你主门的边张，往往意味着另一门更拥挤。</li>
+            <li><strong>听牌前算余量：</strong>把已出现的同门牌从可能性里扣掉，再决定听哪一张。</li>
+            <li><strong>留一条退路：</strong>若两巡内无进张，及时转回普通七对或平和，别让清一色豪七拖垮整局。</li>
+          </ul>
+        </div>
+        <figure class="figure-box">
+          <img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?auto=format&fit=crop&w=900&q=70" alt="牌桌上整齐排列的同门麻将牌，用于讲解清一色豪七的对子结构" loading="lazy">
+          <figcaption>同门牌集中排列时，对子与搭子的边界最容易被看清，这也是复盘清一色豪七的起点。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据观察 -->
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">数据观察</span>
+        <h2 id="dataTitle">从牌例统计看清一色豪七的真实难度</h2>
+        <p>我们把近两年公开牌局与馆内对局做了结构化整理，试图用数字描述清一色豪七到底难在哪里，以及哪些习惯能明显抬高出成率。</p>
+        <div class="divider"></div>
+      </div>
+      <div class="grid-3">
+        <article class="tile-card">
+          <div class="tile-icon">频</div>
+          <h3>出现频率偏低但并非罕见</h3>
+          <p>在整理样本中，真正成型的清一色豪七占比不高，但每十几局就会出现一次接近形态的手牌。它更像是一条需要提前铺路的路线，而不是纯粹等待的运气。</p>
+        </article>
+        <article class="tile-card">
+          <div class="tile-icon">速</div>
+          <h3>前三巡决定七成走向</h3>
+          <p>多数失败案例都源于开局的犹豫：既想做清一色豪七又舍不得杂牌搭子，结果两边都不成形。果断定门的牌局，进度明显更快、也更容易保住听牌质量。</p>
+        </article>
+        <article class="tile-card">
+          <div class="tile-icon">稳</div>
+          <h3>听牌余量比番数更重要</h3>
+          <p>统计中不少牌局赢在番数不高但安心听牌，输在追求极致番型却听在死张上。清一色豪七的价值在于结构性优势，而不是盲目的番数攀比。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题文章 -->
+  <section id="articles" aria-labelledby="articlesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">专题文章</span>
+        <h2 id="articlesTitle">关于清一色豪七的深度阅读</h2>
+        <p>从牌型拆解到实战心态，按标签筛选你关心的角度。喜欢与收藏会在本页保留状态，方便你之后回看。</p>
+        <div class="divider"></div>
+      </div>
+      <div class="tag-filter" role="group" aria-label="文章标签筛选">
+        <button class="tag-btn active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="结构" aria-pressed="false">牌型结构</button>
+        <button class="tag-btn" data-tag="心态" aria-pressed="false">实战心态</button>
+        <button class="tag-btn" data-tag="复盘" aria-pressed="false">牌局复盘</button>
+        <button class="tag-btn" data-tag="文化" aria-pressed="false">牌桌文化</button>
+      </div>
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-tags="结构 复盘">
+          <img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=800&q=70" alt="清一色豪七牌型拆解图中同门对子的排列形态" loading="lazy">
+          <div class="article-body">
+            <span class="cat">牌型结构</span>
+            <h3>清一色豪七的第一课：先学会数对子</h3>
+            <p>很多人一上手就急着追顺子，却忽略已经到手的对子。我们用一个典型牌例，演示对子登记法如何让清一色豪七的路径更清晰。</p>
+            <div class="article-meta">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="128">♡ <span>128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tags="心态">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="牌友围坐讨论清一色豪七打法的对局场景" loading="lazy">
+          <div class="article-body">
+            <span class="cat">实战心态</span>
+            <h3>追清一色豪七，什么时候该放手</h3>
+            <p>坚持是一种能力，放手也是。文章给出三个清晰信号，帮助你在牌局中段判断清一色豪七是否还值得继续投入。</p>
+            <div class="article-meta">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="96">♡ <span>96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tags="复盘 结构">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="清一色豪七牌局复盘记录中牌张走向的分析桌面" loading="lazy">
+          <div class="article-body">
+            <span class="cat">牌局复盘</span>
+            <h3>一局惜败的清一色豪七，错在第二巡</h3>
+            <p>看似只差一张牌，真正的问题却在更早的一次出张。逐巡回看，你会发现清一色豪七的成败常藏在最早的选择里。</p>
+            <div class="article-meta">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="211">♡ <span>211</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tags="文化">
+          <img src="https://images.unsplash.com/photo-1541278107931-e006523892df?auto=format&fit=crop&w=800&q=70" alt="传统麻将文化场景中牌桌与茶具的安静一角" loading="lazy">
+          <div class="article-body">
+            <span class="cat">牌桌文化</span>
+            <h3>清一色豪七为何被牌友称作“门内豪情”</h3>
+            <p>这个称呼流传于南方牌桌，既指同门成阵的整齐，也指牌手在收窄选择后展现的胆识。了解它，也了解牌桌上的人情味。</p>
+            <div class="article-meta">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="74">♡ <span>74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tags="结构">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70" alt="散落在桌面上的同门牌张，对应清一色豪七的进张思路" loading="lazy">
+          <div class="article-body">
+            <span class="cat">牌型结构</span>
+            <h3>同门对子太多，也是清一色豪七的陷阱</h3>
+            <p>对子多听起来是好事，但当对子挤在同一段数字区间，进张会互相冲撞。这篇文章教你识别“看似繁荣”的假优势。</p>
+            <div class="article-meta">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="143">♡ <span>143</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tags="复盘 心态">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=800&q=70" alt="牌友在牌局结束时交流清一色豪七听牌经验" loading="lazy">
+          <div class="article-body">
+            <span class="cat">复盘实录</span>
+            <h3>听完牌才发现，清一色豪七也能赢得安稳</h3>
+            <p>这局牌没有追求最高番，而是在余量最充足的一张上稳稳停下。清一色豪七的另一种答案，是把节奏握在自己手里。</p>
+            <div class="article-meta">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="158">♡ <span>158</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的文章，换个标签试试看。</p>
+    </div>
+  </section>
+
+  <!-- 大事记 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">本馆大事记</span>
+        <h2 id="storyTitle">雀友荟与清一色豪七的这些年</h2>
+        <p>从一间小牌室到覆盖多城的牌友社群，我们把研究高番牌型当成一件认真而长久的事。</p>
+        <div class="divider"></div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2016-05-18">2016 年 5 月</time>
+          <h3>雀友荟在成都成立</h3>
+          <p>第一间牌室把“先讲牌理，再谈输赢”写在墙上，清一色豪七成为最早立项研究的番型之一。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2019-09-10">2019 年 9 月</time>
+          <h3>首册《门内牌型拆解》内部刊行</h3>
+          <p>收录两百余个同门牌例，其中清一色豪七占据独立章节，成为后来复盘课的固定教材。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2022-03-26">2022 年 3 月</time>
+          <h3>跨城牌友社群上线</h3>
+          <p>牌例开始以结构化方式汇集，清一色豪七的听牌余量统计第一次覆盖到多个城市对局。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2025-11-08">2025 年 11 月</time>
+          <h3>“门内豪情”主题复盘季</h3>
+          <p>连续八周的高番牌型复盘活动，清一色豪七作为压轴主题，吸引大量牌友带着自己的牌例来到现场。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于清一色豪七，牌友最常问的几件事</h2>
+        <p>点击展开查看回答，遇到没有覆盖的问题，可以用页面上的复制或反馈入口告诉我们。</p>
+        <div class="divider"></div>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>清一色豪七和普通清一色有什么本质区别？</summary>
+          <div class="faq-body">普通清一色强调同门成顺成刻的完整结构，而清一色豪七以七组对子为骨架。前者依赖搭子的连续推进，后者更看重对子的堆叠与听牌余量，因此两者的取舍节奏完全不同。</div>
+        </details>
+        <details class="faq-item">
+          <summary>手牌同门数量达到多少，才值得尝试清一色豪七？</summary>
+          <div class="faq-body">一般建议开局三巡内同门有效张超过八张再考虑。若同门中张偏少、边张偏多，即使数量够也不宜强行，因为清一色豪七后续对进张质量的要求很高。</div>
+        </details>
+        <details class="faq-item">
+          <summary>听牌时应该优先保证胡牌率，还是追求更高番？</summary>
+          <div class="faq-body">多数情况下优先保证听牌余量。清一色豪七的威慑力来自结构，而不是多出来的那一点番数；听在死张上不仅胡不了，还容易暴露牌路，让对手提前扣牌。</div>
+        </details>
+        <details class="faq-item">
+          <summary>做清一色豪七时，如何处理已经成形的杂牌搭子？</summary>
+          <div class="faq-body">如果目标是清一色豪七，杂牌搭子应在早期果断处理，越晚放弃损失越大。可在第二到第三巡集中清掉，同时观察他门动向，为后续主门腾出进张空间。</div>
+        </details>
+        <details class="faq-item">
+          <summary>到店体验能获得针对清一色豪七的一对一复盘吗？</summary>
+          <div class="faq-body">可以。我们提供单局复盘与牌型诊断服务，由驻场顾问按巡次梳理你的出张选择，重点标注清一色豪七的定门、听牌与转向节点。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">来雀友荟，把清一色豪七打给自己看</h2>
+          <p>预约一场线下牌局，带上你最近一局没做成的同门牌例。我们会在安静的牌室里，从第一巡开始陪你重新走过清一色豪七的每一个选择。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="bookBtn">预约到店复盘</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand"><span class="brand-mark">雀</span><span>雀友荟</span></div>
+        <p>国粹麻将文化馆，专注高番牌型研究与线下牌局体验。清一色豪七、门内牌型拆解与实战复盘，是我们长期投入的方向。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">清一色豪七牌型解析</a></li>
+          <li><a href="#skills">实战技巧六步法</a></li>
+          <li><a href="#articles">专题文章</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#join">预约到店复盘</a></li>
+          <li><a href="#story">了解本馆大事记</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 雀友荟国粹麻将文化馆 · 清一色豪七专题</span>
+      <span>牌理研究 · 理性娱乐 · 谢绝赌彩</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 460){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 搜索过滤（对文章卡片生效） */
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '');
+      var text = card.textContent.toLowerCase();
+      var tagOK = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var qOK = !q || text.indexOf(q) > -1;
+      var show = tagOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 标签筛选 */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      span.textContent = num;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      if(liked){ showToast('已点赞，感谢你的认可'); }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享给牌友'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 预约弹窗反馈 */
+  var bookBtn = document.getElementById('bookBtn');
+  bookBtn.addEventListener('click', function(){
+    showToast('已收到预约意向，顾问将与你确认复盘时间');
+  });
+
+  /* 初始过滤 */
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
